@@ -662,7 +662,7 @@
 
   <!-- TOP -->
   <div class="top">
-    <a href="index.html" class="brand"><img src="assets/logo.png" alt="ZabudujTO"/></a>
+    <a href="index.html" class="brand"><img src="assets/logo-sm.png" alt="ZabudujTO" width="360" height="245" decoding="async"/></a>
     <div class="stepper" id="stepper"></div>
     <div class="top-right">
       <button class="save-btn" id="linkBtn" title="Skopiuj link do tego projektu">Link do projektu</button>
@@ -845,7 +845,7 @@
             <button type="button" class="sketch-open-btn" id="sketchOpen">Narysuj wnękę</button>
           </div>
           <div class="sketch-preview" id="sketchPreview" hidden>
-            <img id="sketchThumb" alt="Szkic wnęki"/>
+            <img id="sketchThumb" alt="Szkic wnęki" decoding="async" loading="lazy"/>
             <div class="sketch-preview-meta">
               <span class="mono">Szkic dołączony do zapytania</span>
               <button type="button" class="sketch-clear" id="sketchClear">Usuń szkic</button>
@@ -898,7 +898,7 @@
               </div>
             </div>
             <div class="hc-diag">
-              <img src="assets/types/schemat-pomiaru.png" alt="Schemat pomiaru wnęki" style="width:100%;height:auto;display:block"/>
+              <img src="assets/types/schemat-pomiaru.png" alt="Schemat pomiaru wnęki" style="width:100%;height:auto;display:block" decoding="async" loading="lazy"/>
             </div>
           </div>
         </div>
@@ -927,7 +927,7 @@
         <div class="f-sub" style="margin-bottom:.8rem">Wybierz najpierw — wpływa na dostępną wysokość sekcji.</div>
         <div class="base-grid">
           <div class="base-card" data-base="cokol">
-            <div class="base-img"><img src="assets/types/cokol.png" alt="Cokoł"/></div>
+            <div class="base-img"><img src="assets/types/cokol.png" alt="Cokoł" decoding="async" loading="lazy"/></div>
             <div class="base-info">
               <div class="base-name">Na cokole</div>
               <div class="base-desc">100 mm, ukryty pod meblem</div>
@@ -935,7 +935,7 @@
             </div>
           </div>
           <div class="base-card" data-base="podloga">
-            <div class="base-img"><img src="assets/types/podloga.png" alt="Podłoga"/></div>
+            <div class="base-img"><img src="assets/types/podloga.png" alt="Podłoga" decoding="async" loading="lazy"/></div>
             <div class="base-info">
               <div class="base-name">Na podłodze</div>
               <div class="base-desc">Mebel stoi bezpośrednio na podłodze</div>
@@ -943,7 +943,7 @@
             </div>
           </div>
           <div class="base-card" data-base="wiszacy" hidden>
-            <div class="base-img"><img src="assets/types/wiszacy.png" alt="Wiszący"/></div>
+            <div class="base-img"><img src="assets/types/wiszacy.png" alt="Wiszący" decoding="async" loading="lazy"/></div>
             <div class="base-info">
               <div class="base-name">Wiszący</div>
               <div class="base-desc">Mebel zawieszony na ścianie (na stelażu)</div>
@@ -1132,7 +1132,7 @@
           <div class="lead-cell full"><label>Kod pocztowy + miasto</label><input type="text" id="leadCity" placeholder="40-001 Katowice"/></div>
           <div class="lead-cell full"><label>Uwagi (opcjonalnie)</label><textarea id="leadNotes" placeholder="Np. wybrany dekor spoza listy, termin realizacji, pytania…"></textarea></div>
           <div class="lead-cell full">
-            <label>Załączniki — w tym <strong>zdjęcie wnęki</strong> <span class="lead-hint">PDF, JPG, PNG, DXF — do 5 plików, łącznie 10 MB</span></label>
+            <label>Załączniki — w tym <strong>zdjęcie wnęki</strong> <span class="lead-hint">PDF, JPG, PNG, DXF — do 5 plików, łącznie 3 MB</span></label>
             <div class="attach-hint">Prosimy o zdjęcie wnęki, w której stanie mebel — pomoże nam to lepiej dopasować projekt i uniknąć poprawek.</div>
             <div class="file-drop" id="fileDrop">
               <input type="file" id="leadFiles" multiple accept=".pdf,.jpg,.jpeg,.png,.dxf,.dwg,image/*"/>
@@ -1236,9 +1236,9 @@
 })();
 </script>
 
-<script src="konfigurator-data.js?v=229"></script>
-<script src="konfigurator-3d.js?v=229"></script>
-<script src="konfigurator-docs.js?v=229"></script>
-<script src="konfigurator-app.js?v=229"></script>
+<script src="konfigurator-data.js?v=239"></script>
+<script src="konfigurator-3d.js?v=239"></script>
+<script src="konfigurator-docs.js?v=239"></script>
+<script src="konfigurator-app.js?v=239"></script>
 </body>
 </html>
